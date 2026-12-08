@@ -1,0 +1,108 @@
+#rhythm {
+    cursor: pointer;
+}
+#harmony {
+    cursor: pointer;
+}
+#wind-chime {
+    cursor: pointer;
+    pointer-events: all;
+}
+#white-noise {
+    cursor: pointer;
+}
+#birds {
+    position: absolute;
+    width: 229px;
+    height: 235px;
+    left: 48px;
+    top: 763px;
+ cursor: pointer;
+}
+#cat {
+    position: absolute;
+    width: 315px;
+    height: 323px;
+    left: 929px;
+    top: 559px;
+    cursor: pointer;
+}
+.glow {
+    animation: glowing 2s ease-in-out infinite alternate;
+}
+
+@keyframes glowing {
+    from {
+        filter: drop-shadow(0 0 10px rgb(216, 244, 249));
+    }
+    to {
+        filter: drop-shadow(0 0 40px rgb(216, 244, 249));
+    }
+}
+
+#drums {
+position: absolute;
+width: 276px;
+height: 85px;
+left: 316px;
+top: 305px;
+
+font-family: 'Mystery Quest';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 55px;
+
+color: #F4C322;
+}
+
+#melody {
+position: absolute;
+width: 276px;
+height: 85px;
+left: 672px;
+top: 513px;
+
+font-family: 'Mystery Quest';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 55px;
+
+color: #EB5959;
+}
+
+#whitenoise-txt{
+position: absolute;
+width: 276px;
+height: 85px;
+left: 1360px;
+top: 450px;
+
+font-family: 'Mystery Quest';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 50px;
+
+color: #98B023;
+}
+
+#windchime-txt{
+position: absolute;
+width: 393px;
+height: 194px;
+left: 980px;
+top: 160px;
+
+font-family: 'Mystery Quest';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 100%;
+color: #229DEF;
+}
+
+.reset{
+cursor: pointer;
+}
