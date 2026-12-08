@@ -14,7 +14,7 @@ for (let i = 0; i < music.length; i++) {
     } else if (music[i] === "rhythm" || music[i] === "wind-chime") {
         audio[i].volume = 0.08;
     } else {
-        audio[i].volume = 0.8;
+        audio[i].volume = 0.4;
     }
 
     instrument.addEventListener("click", function() {
